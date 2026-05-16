@@ -1,0 +1,14 @@
+C:\Proyect\PruebaWilmy\PruebaWilmy\bin\Debug\net10.0\PruebaWilmy.exe
+C:\Proyect\PruebaWilmy\PruebaWilmy\bin\Debug\net10.0\PruebaWilmy.deps.json
+C:\Proyect\PruebaWilmy\PruebaWilmy\bin\Debug\net10.0\PruebaWilmy.runtimeconfig.json
+C:\Proyect\PruebaWilmy\PruebaWilmy\bin\Debug\net10.0\PruebaWilmy.dll
+C:\Proyect\PruebaWilmy\PruebaWilmy\bin\Debug\net10.0\PruebaWilmy.pdb
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.AssemblyInfoInputs.cache
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.AssemblyInfo.cs
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.csproj.CoreCompileInputs.cache
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.dll
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\refint\PruebaWilmy.dll
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.pdb
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\PruebaWilmy.genruntimeconfig.cache
+C:\Proyect\PruebaWilmy\PruebaWilmy\obj\Debug\net10.0\ref\PruebaWilmy.dll
