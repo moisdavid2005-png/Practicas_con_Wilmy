@@ -11,11 +11,11 @@ public class Wilmy
 
     public string Hablar()
 
-    {        return $"{this.nombre} esta hablando";
+    {        return $"{this.nombre} esta hablando y es mayor que tu ";
         //return f"{wilmy} esta hablando"
     }
 
-
+    
 
 }
 //flujo
